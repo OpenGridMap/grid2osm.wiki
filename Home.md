@@ -17,3 +17,15 @@ System requirements:
 * Eclipse
 * Java
 * Play Framework 1.2.7
+
+1. Import the GisWeb project into Exclipse:
+File -> Import -> Git -> Projects from Git -> Existing local repository
+2. Add the Play Framework library to GisWeb: Open the GisWeb's .classpath file and update the path to library
+
+`<classpathentry kind="lib" path="/opt/play-1.2.7/framework/lib/jaxen-1.1.jar"/>`
+
+becomes
+
+`<classpathentry kind="lib" path="/home/user/libs/play-1.2.7/framework/lib/jaxen-1.1.jar"/>`
+
+or something else.
